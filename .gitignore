@@ -1,0 +1,10 @@
+# 개인 메모·PC 표시 파일 (공개 금지)
+질의문.txt
+000_*
+
+# 점검 결과·임시 파일
+repo_check_results/
+*.zip
+__pycache__/
+*.pyc
+desktop.ini
